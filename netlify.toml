@@ -1,0 +1,6 @@
+# This is a static site with no build step: the page is served as-is.
+# This overrides the "npm run build" command set in the project settings,
+# which fails because the repository has no package.json.
+[build]
+  command = "echo 'Static site - no build step required'"
+  publish = "."
