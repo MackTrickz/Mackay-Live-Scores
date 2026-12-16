@@ -1,0 +1,6 @@
+# Static single-page site: no framework, package manager or dependencies.
+# The page lives in "mackaylivescore .html", so the build copies it to
+# dist/index.html so it's served at the site root.
+[build]
+  command = 'mkdir -p dist && cp "mackaylivescore .html" dist/index.html'
+  publish = "dist"
